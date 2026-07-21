@@ -3,7 +3,7 @@
 // =============================
 
 const PASSWORD = "143";      // Change your password here
-const NAME = "Jes";          // Change to her name
+const NAME = "Blank";          // Change to her name
 
 // =============================
 
